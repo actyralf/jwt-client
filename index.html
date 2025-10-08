@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,7 +7,19 @@
     <title>jwt-client</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <h1>Authorization exercise</h1>
+    <form class="login-form">
+      <div class="form-element">
+        <label for="id-1">Username</label>
+        <input name="username" id="id-1" type="text" />
+      </div>
+      <div class="form-element">
+        <label for="password">Password</label>
+        <input name="password" id="password" type="text" />
+      </div>
+      <button>Login</button>
+    </form>
+    <button id="get-data-button">Get protected data</button>
   </body>
+  <script type="module" src="/src/main.ts"></script>
 </html>
